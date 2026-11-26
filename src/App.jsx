@@ -5,6 +5,7 @@ import Home from './pages/Home'
 import Products from './pages/Products'
 import About from './pages/About'
 import Contact from './pages/Contact'
+import SocialLinks from './pages/SocialLinks'
 import ScrollToTop from './components/ScrollToTop'
 import SmoothScroll from './components/SmoothScroll'
 
@@ -20,6 +21,7 @@ function App() {
                     <Route path="/products" element={<Products />} />
                     <Route path="/about" element={<About />} />
                     <Route path="/contact" element={<Contact />} />
+                    <Route path="/social-links" element={<SocialLinks />} />
                 </Routes>
             </main>
             <Footer />

@@ -56,3 +56,24 @@ export const contactInfo = {
     email: 'info@panda.pk',
     address: 'Gujranwala, Pakistan'
 }
+
+export const socialLinks = [
+    {
+        id: 'website',
+        name: 'Official Website',
+        handle: 'www.pandasolvent.com',
+        url: 'https://www.pandasolvent.com',
+    },
+    {
+        id: 'facebook',
+        name: 'Facebook',
+        handle: 'Demo Link • /pandasolvent',
+        url: 'https://www.facebook.com/pandasolvent',
+    },
+    {
+        id: 'tiktok',
+        name: 'TikTok',
+        handle: 'Demo Link • @pandasolvent',
+        url: 'https://www.tiktok.com/@pandasolvent',
+    },
+]
